@@ -1,0 +1,9 @@
+﻿  Exámen Final - AED I.cpp
+D:\2023\Algoritmos y Estructuras de Datos I\Final\Exámen Final - AED I\Exámen Final - AED I\Exámen Final - AED I.cpp(99,44): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\2023\Algoritmos y Estructuras de Datos I\Final\Exámen Final - AED I\Exámen Final - AED I\Exámen Final - AED I.cpp(100,44): warning C4305: 'argument': truncation from 'double' to 'float'
+  Funciones_Archivo.cpp
+  Funciones_Cola.cpp
+  Funciones_ListaD.cpp
+  Generating Code...
+D:\2023\Algoritmos y Estructuras de Datos I\Final\Exámen Final - AED I\Exámen Final - AED I\Funciones_ListaD.cpp(267,1): warning C4715: 'Lista_Doble::RET_COD': not all control paths return a value
+  Exámen Final - AED I.vcxproj -> D:\2023\Algoritmos y Estructuras de Datos I\Final\Exámen Final - AED I\x64\Debug\Exámen Final - AED I.exe
